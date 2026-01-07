@@ -1,0 +1,14 @@
+
+mqtt:
+  urls:
+    - "tcp://localhost:1883"
+  username: "test"
+  password: "test123."
+
+
+logging:
+  level:
+    org.springframework.integration: info
+    org.eclipse.paho.mqttv5: info
+server:
+  port: 8085
